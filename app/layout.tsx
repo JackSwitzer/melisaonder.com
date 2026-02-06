@@ -1,28 +1,10 @@
 import React from 'react';
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
-import { GeistSans } from 'geist/font/sans';
-// import Script from 'next/script'; // Removed Script import
 import "../styles/globals.css";
-// import DarkModeToggle from "./components/shared/DarkModeToggle"; // Removed DarkModeToggle import
-
-const inter = Inter({ 
-  subsets: ["latin"],
-  variable: '--font-inter',
-});
-
-const playfairDisplay = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-playfair-display',
-  // Add weights if needed, e.g., weight: ['400', '700']
-});
-
-// GeistSans is imported directly and provides a variable name
 
 export const metadata: Metadata = {
-  title: "Melisa Onder", // Simplified title
-  description: "Melisa Onder's Portfolio.", // Simplified description
-  // Removed openGraph for now, can be added back later
+  title: "Melisa Onder",
+  description: "Melisa Onder - Political Science & Legal Studies",
 };
 
 export default function RootLayout({
@@ -31,14 +13,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${playfairDisplay.variable} ${GeistSans.variable} ${inter.variable}`}>
+    <html lang="en">
       <head>
-        {/* Basic head elements, analytics removed for now */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Libre+Franklin:wght@200;300;400;500&display=swap" rel="stylesheet" />
       </head>
-      <body className={`font-sans antialiased bg-white text-black`}>
-        {/* Removed dark mode toggle button */}
+      <body className="antialiased">
         {children}
       </body>
     </html>
   );
-} 
+}

@@ -8,24 +8,29 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['var(--font-playfair-display)', 'var(--font-geist-sans)', 'var(--font-inter)', 'sans-serif'],
+      colors: {
+        // Primary palette
+        olive: '#5C6B4A',
+        'soft-pink': '#E8C4C4',
+        plum: '#6B4C7A',
+        'warm-brown': '#C9A67A',
+        'near-black': '#1C1917',
+        cream: '#FAF7F2',
+        'cream-alt': '#F5F0E8',
       },
-      // backgroundImage: { // Removed as likely unused
-      //   "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-      //   "gradient-conic":
-      //     "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
-      // },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        'body': ['"Libre Franklin"', 'system-ui', 'sans-serif'],
+      },
       screens: {
-        sm: "640px", // Default, but explicit for clarity
-        md: "768px", // Default, but explicit for clarity
-        lg: "1024px", // Default, but explicit for clarity
+        sm: "640px",
+        md: "768px",
+        lg: "1024px",
+        xl: "1280px",
       },
     },
   },
-  plugins: [
-    require('@tailwindcss/aspect-ratio'),
-  ],
-  // darkMode: "class", // Removed as dark mode is not currently implemented
+  plugins: [],
 };
-export default config; 
+
+export default config;
